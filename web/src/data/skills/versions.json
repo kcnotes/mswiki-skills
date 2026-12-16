@@ -1,6 +1,9 @@
 {
-    "defaultVersion": "gms-v272",
+    "defaultVersion": "gms-v273",
     "versions": {
+        "gms-v273": {
+            "tabber": "GMS v273"
+        },
         "gms-v272": {
             "tabber": "GMS v272"
         },
